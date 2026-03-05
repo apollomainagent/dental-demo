@@ -6,7 +6,6 @@ import Reviews from "@/components/Reviews";
 import HoursLocation from "@/components/HoursLocation";
 import Footer from "@/components/Footer";
 import BookButton from "@/components/BookButton";
-import ChatWidget from "@/components/ChatWidget";
 
 export default function Home() {
   return (
@@ -19,7 +18,7 @@ export default function Home() {
       <HoursLocation />
       <Footer />
       <BookButton />
-      <ChatWidget />
+
     </main>
   );
 }
