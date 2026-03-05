@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], variable: '--font-inter' });
+const playfair = Playfair_Display({ subsets: ["latin"], variable: '--font-playfair' });
 
 export const metadata: Metadata = {
-  title: "Fremont Family Dental | Accepting New Patients",
-  description:
-    "Fremont Family Dental — your trusted family dentist in Fremont, CA. General, cosmetic, orthodontic, pediatric & emergency dental care. Now accepting new patients.",
+  title: "Fremont Family Dental | Premium Care",
+  description: "Fremont Family Dental — luxury general, cosmetic, and pediatric dental care.",
 };
 
 export default function RootLayout({
@@ -17,8 +17,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
+    <html lang="en" className="scroll-smooth">
+      <body className={`${inter.variable} ${playfair.variable} font-sans bg-background text-foreground antialiased`}>
         {children}
         <Script
           src="https://widgets.leadconnectorhq.com/loader.js"
